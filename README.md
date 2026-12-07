@@ -26,6 +26,7 @@ A 15–20 minute interactive review for 10th-grade New York State Regents Chemis
 ## Other features
 
 - **Navigation and help:** Back, Next, Reset and Hint in every part; Check Answer on every challenge. Hints never give away answers.
+- **Calculator:** a 🧮 Calculator button in the header opens a floating calculator with exact decimals, parentheses, scientific notation (EE), Ans and a history list.
 - **Accessibility:** keyboard and tap alternatives for every drag-and-drop task; support levels, glossary, read aloud, reduced motion and themes.
 - **Optional sound:** off by default.
 - **No teacher answer mode:** none is included, matching the other lessons.
